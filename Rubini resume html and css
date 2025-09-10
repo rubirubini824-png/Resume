@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume - Rubini Mohan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: #ffffff;
+            padding: 20px;
+            border: 1px solid #ddd;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #ccc;
+            margin: 15px 0;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        ul {
+            margin: 5px 0 0 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Rubini Mohan</h1>
+        <p style="text-align:center;"><strong>2nd Year Student</strong> <br>
+        TJS College of Arts and Science</p>
+        <hr>
+
+        <div class="section">
+            <h2>Objective</h2>
+            <p>To enhance my skills in programming and contribute effectively to projects while gaining practical knowledge during my academic journey.</p>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <p><strong>Bachelor of Science (2nd Year)</strong><br>
+            TJS College of Arts and Science</p>
+        </div>
+
+        <div class="section">
+            <h2>Skills</h2>
+            <ul>
+                <li>Python</li>
+                <li>C++</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Data Structures</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
